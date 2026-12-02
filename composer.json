@@ -1,0 +1,23 @@
+{
+    "name": "masga/scraper",
+    "description": "My Manga/Manhwa/Manhua Web Scraper Project",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "mxsgx",
+            "email": "45129872+mxsgx@users.noreply.github.com"
+        }
+    ],
+    "require": {
+        "symfony/http-client": "^5.0",
+        "symfony/dom-crawler": "^5.0",
+        "symfony/css-selector": "^5.0",
+        "symfony/http-foundation": "^5.0",
+        "ext-json": "*",
+        "phpfastcache/phpfastcache": "^7.1"
+    },
+    "require-dev": {
+        "symfony/var-dumper": "^5.0"
+    }
+}
