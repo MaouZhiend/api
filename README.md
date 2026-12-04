@@ -34,30 +34,5 @@ deploy the change to the API server.
   "download": "[url|null]"
 }
 ```
- 
-### Supported URLs List
-- bacakomik.co
-- bacamanga.cc
-- bacamanhua.com
-- doujindesu.info
-- kiryuu.co
-- kittydesu.com
-- komikdex.com
-- komikav.com
-- komikcast.com
-- komikgue.com
-- komikid.com
-- komikindo.com
-- komiku.co.id
-- komikmama.net
-- komikmanga.com
-- komikstation.com
-- maid.my.id
-- mangatoon.mobi
-- mangasusu.mobi
-- manhwahentai.me
-- manhwaslime.blogspot.com
-- ngomik.in
-
 ### License
 This project under MIT license.
